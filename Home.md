@@ -41,7 +41,7 @@
 
 | /menu | /mistika | /eenc list | /warp camp |
 |:--:|:--:|:--:|:--:|
-| ![Menu](https://cdn.modrinth.com/data/cached_images/0ba016b938ffbed97aea2686fa39ffbd86c90a5a.png) | ![mistika](https://cdn.modrinth.com/data/cached_images/c1088cdebc1283b6cd9744639995dba14bfbb320.png) | ![eenc](https://cdn.modrinth.com/data/cached_images/cfe0af16012788807876dbc9e6d76507d7098dae.png) | ![camp](https://cdn.modrinth.com/data/cached_images/0b6a37c015a7c442e8b7b2688c6114b5eb697312.png) |
+| ![Menu](https://cdn.modrinth.com/data/cached_images/0ba016b938ffbed97aea2686fa39ffbd86c90a5a.png) | ![mistika](https://cdn.modrinth.com/data/cached_images/c1088cdebc1283b6cd9744639995dba14bfbb320.png) | ![eenc](https://cdn.modrinth.com/data/cached_images/cfe0af16012788807876dbc9e6d76507d7098dae.png) | ![camp](https://i.ibb.co/jkGp4FGZ/2026-04-03-16-21-14.png) |
 
 </div>
 
